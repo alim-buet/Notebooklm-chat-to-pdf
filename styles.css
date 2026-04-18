@@ -1,0 +1,151 @@
+/* Button Styles */
+#nlmpdf-download-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #1a73e8; /* Google Blue */
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-family: "Google Sans", Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  z-index: 10000;
+  transition: all 0.2s ease;
+}
+
+#nlmpdf-download-btn:hover {
+  background-color: #1557b0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+#nlmpdf-download-btn:active {
+  transform: translateY(0);
+}
+
+#nlmpdf-download-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* PDF Print Styles (Only applied inside the temporary wrapper before conversion) */
+.nlmpdf-container {
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  color: #202124;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+}
+
+.nlmpdf-header {
+  text-align: center;
+  border-bottom: 2px solid #e8eaed;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+}
+
+.nlmpdf-header h1 {
+  margin: 0 0 5px 0;
+  color: #1a73e8;
+  font-size: 24px;
+}
+
+.nlmpdf-header p {
+  color: #5f6368;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Base bubble styling */
+.nlmpdf-user-message,
+.nlmpdf-ai-message {
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  clear: both;
+  word-wrap: break-word;
+}
+
+/* User Message */
+.nlmpdf-user-message {
+  background-color: #f1f3f4; /* Light Gray */
+  margin-left: 20%;
+  border-bottom-right-radius: 4px;
+}
+
+/* AI response */
+.nlmpdf-ai-message {
+  background-color: #e8f0fe; /* Light Blue */
+  margin-right: 10%;
+  border-bottom-left-radius: 4px;
+}
+
+/* Markdown formatting inside bubbles */
+.nlmpdf-container p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+.nlmpdf-container p:last-child {
+  margin-bottom: 0;
+}
+
+/* Bold, Italics, Links */
+.nlmpdf-container strong {
+  font-weight: 700;
+  color: #000;
+}
+
+.nlmpdf-container a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+/* Lists */
+.nlmpdf-container ul,
+.nlmpdf-container ol {
+  margin-top: 0.5em;
+  padding-left: 24px;
+}
+
+/* Code Blocks */
+.nlmpdf-container pre {
+  background-color: #282c34; /* Dark background */
+  color: #abb2bf;
+  padding: 12px 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  margin: 10px 0;
+  white-space: pre-wrap;
+}
+
+.nlmpdf-container code {
+  font-family: "Courier New", Courier, monospace;
+  background-color: rgba(0, 0, 0, 0.05);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.nlmpdf-container pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+/* Prevent page breaks inside messages */
+.nlmpdf-user-message,
+.nlmpdf-ai-message,
+.nlmpdf-container pre {
+  page-break-inside: avoid;
+}
